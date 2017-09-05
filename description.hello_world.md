@@ -1,3 +1,11 @@
+# Table of contents
+* [IDL](#idl)
+* [Generating adapters](#generating-adapters)
+* [Component code](#component-code)
+* [Component manifest](#component-manifest)
+* [Client code](#client-code)
+* [Running the example](#running-the-example)
+
 # IDL
 First, you need to describe some interfaces for the components in [[Joint IDL|idl]].
 
