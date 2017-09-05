@@ -1,1 +1,1 @@
-[[CMake|buildsystems/cmake]]
+[[CMake|buildsystems.cmake]]
