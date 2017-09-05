@@ -1,3 +1,12 @@
+# Table of contents
+* [Integer](#integer)
+* [Floating point](#floating-point)
+* [Strings](#strings)
+* [Arrays](#arrays)
+* [Enumerations](#enumerations)
+* [Structures](#structures)
+* [Interfaces](#interfaces)
+
 # Integer
 * **i8** - 8-bit signed integer
 * **i16** - 16-bit signed integer
@@ -18,7 +27,6 @@ i64 fileSize;
 f64 velocity;
 ```
 
-
 # Strings
 ```
 string filename;
@@ -29,7 +37,7 @@ string filename;
 string[] words;
 ```
 
-# Enums
+# Enumerations
 ```
 enum State
 {
@@ -40,7 +48,7 @@ enum State
 }
 ```
 
-# Structs
+# Structures
 ```
 struct Point
 {
