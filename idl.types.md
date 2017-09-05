@@ -1,3 +1,5 @@
+[[Back to idl|idl]]
+
 # Table of contents
 * [Integer](#integer)
 * [Floating point](#floating-point)
