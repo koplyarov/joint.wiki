@@ -27,6 +27,8 @@ Implementing components is pretty straightforward.
 
 _component/\_\_init\_\_.py_
 ```python
+from .adapters import *
+
 class Greeter(example_IGreeter):
     def Greet(target):
         return "Hello, {}!!!".format(target)
