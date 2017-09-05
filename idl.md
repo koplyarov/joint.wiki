@@ -1,1 +1,1 @@
-* [[Type system|idl/types]]
+* [[Type system|idl.types]]
