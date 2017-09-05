@@ -30,8 +30,11 @@ _component/\_\_init\_\_.py_
 from .adapters import *
 
 class Greeter(example_IGreeter):
-    def Greet(target):
+    def Greet(self, target):
         return "Hello, {}!!!".format(target)
+
+def GetGreeter(moduleCtx):
+    return moduleCtx.CreateComponent(joint_IObject, Greeter)
 ```
 
 # Component manifest
