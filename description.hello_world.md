@@ -54,9 +54,7 @@ _runner/main.cpp_
 
 int main(int argc, const char** argv)
 {
-    using namespace joint;
-
-    Module m("component.jm");
+    joint::Module m("component.jm");
     example::IGreeter_Ptr greeter = m.GetRootObject<example::IGreeter>("GetGreeter");
 
     std::cout << greeter->Greet("World") << std::endl;
