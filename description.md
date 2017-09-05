@@ -1,1 +1,1 @@
-[["Hello, World" example|description/hello-world]]
+[["Hello, World" example|description.hello_world]]
